@@ -1,0 +1,13 @@
+# Python System Files
+.venv/
+__pycache__/
+*.pyc
+
+# dbt Artifacts (Logs and compiled code)
+bank_warehouse/target/
+bank_warehouse/logs/
+bank_warehouse/dbt_packages/
+
+# OS Junk
+.DS_Store
+Thumbs.db

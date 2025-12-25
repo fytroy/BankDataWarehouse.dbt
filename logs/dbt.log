@@ -1,0 +1,211 @@
+[0m18:03:10.549819 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011602D68470>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001167EBCC0E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001160283D2E0>]}
+
+
+============================== 18:03:10.566392 | 6a875191-3bac-458f-8f9e-3ab60a1bbd72 ==============================
+[0m18:03:10.566392 [info ] [MainThread]: Running with dbt=1.11.2
+[0m18:03:10.568407 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\rodney\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt init bank_warehouse', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:03:10.644812 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\rodney\.dbt
+[0m18:03:10.653351 [debug] [MainThread]: Starter project path: C:\Users\rodney\Desktop\a\BankDataWarehouse\.venv\Lib\site-packages\dbt\include\starter_project
+[0m18:03:10.703204 [info ] [MainThread]: 
+Your new dbt project "bank_warehouse" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:03:10.705516 [info ] [MainThread]: Setting up your profile.
+[0m18:07:33.016807 [info ] [MainThread]: Profile bank_warehouse written to C:\Users\rodney\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m18:07:33.018803 [debug] [MainThread]: Command `dbt init` succeeded at 18:07:33.018803 after 262.77 seconds
+[0m18:07:33.019805 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011604143E60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001160425E600>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000116044B87D0>]}
+[0m18:07:33.021010 [debug] [MainThread]: Flushing usage events
+[0m18:07:35.215208 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:13:14.986747 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C980766300>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C980C1AE40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9804262A0>]}
+
+
+============================== 18:13:15.003142 | 1133caf2-bd0c-4001-87c5-6da0bceda013 ==============================
+[0m18:13:15.003142 [info ] [MainThread]: Running with dbt=1.11.2
+[0m18:13:15.004367 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\rodney\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:13:15.052127 [info ] [MainThread]: dbt version: 1.11.2
+[0m18:13:15.052127 [info ] [MainThread]: python version: 3.12.10
+[0m18:13:15.053125 [info ] [MainThread]: python path: C:\Users\rodney\Desktop\a\BankDataWarehouse\.venv\Scripts\python.exe
+[0m18:13:15.054757 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m18:13:15.842700 [info ] [MainThread]: Using profiles dir at C:\Users\rodney\.dbt
+[0m18:13:15.843776 [info ] [MainThread]: Using profiles.yml file at C:\Users\rodney\.dbt\profiles.yml
+[0m18:13:15.845008 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\rodney\Desktop\a\BankDataWarehouse\dbt_project.yml
+[0m18:13:15.846061 [info ] [MainThread]: adapter type: sqlserver
+[0m18:13:15.846624 [info ] [MainThread]: adapter version: 1.9.0
+[0m18:13:15.847683 [info ] [MainThread]: Configuration:
+[0m18:13:15.848228 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:13:15.849246 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:13:15.849246 [info ] [MainThread]: Required dependencies:
+[0m18:13:15.851009 [debug] [MainThread]: Executing "git --help"
+[0m18:13:15.969197 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m18:13:15.969706 [debug] [MainThread]: STDERR: "b''"
+[0m18:13:15.969706 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:13:15.971232 [info ] [MainThread]: Connection:
+[0m18:13:15.972662 [info ] [MainThread]:   server: ROYSHP\FYT
+[0m18:13:15.972662 [info ] [MainThread]:   database: BankWarehouseDB
+[0m18:13:15.973677 [info ] [MainThread]:   schema: dbo
+[0m18:13:15.974996 [info ] [MainThread]:   UID: None
+[0m18:13:15.975998 [info ] [MainThread]:   client_id: None
+[0m18:13:15.976508 [info ] [MainThread]:   authentication: sql
+[0m18:13:15.978228 [info ] [MainThread]:   encrypt: True
+[0m18:13:15.979244 [info ] [MainThread]:   trust_cert: False
+[0m18:13:15.980413 [info ] [MainThread]:   retries: 3
+[0m18:13:15.981412 [info ] [MainThread]:   login_timeout: 0
+[0m18:13:15.981412 [info ] [MainThread]:   query_timeout: 0
+[0m18:13:15.983041 [info ] [MainThread]:   trace_flag: False
+[0m18:13:15.984057 [info ] [MainThread]:   port: 1433
+[0m18:13:15.985998 [info ] [MainThread]: Registered adapter: sqlserver=1.9.0
+[0m18:13:16.915105 [debug] [MainThread]: Acquiring new sqlserver connection 'debug'
+[0m18:13:16.916697 [debug] [MainThread]: Using sqlserver connection "debug"
+[0m18:13:16.916697 [debug] [MainThread]: On debug: select 1 as id
+[0m18:13:16.918080 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:13:16.919160 [debug] [MainThread]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ROYSHP\FYT;Database=BankWarehouseDB;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m18:13:17.058362 [debug] [MainThread]: fabric adapter: Got a retryable error when attempting to open a sqlserver connection.
+3 attempts remaining. Retrying in 1 seconds.
+Error:
+('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]SSL Provider: The certificate chain was issued by an authority that is not trusted.\r\n (-2146893019) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (-2146893019); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+[0m18:13:18.059634 [debug] [MainThread]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ROYSHP\FYT;Database=BankWarehouseDB;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m18:13:18.069956 [debug] [MainThread]: fabric adapter: Got a retryable error when attempting to open a sqlserver connection.
+2 attempts remaining. Retrying in 1 seconds.
+Error:
+('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]SSL Provider: The certificate chain was issued by an authority that is not trusted.\r\n (-2146893019) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (-2146893019); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+[0m18:13:19.072289 [debug] [MainThread]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ROYSHP\FYT;Database=BankWarehouseDB;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m18:13:19.083541 [debug] [MainThread]: fabric adapter: Got a retryable error when attempting to open a sqlserver connection.
+1 attempts remaining. Retrying in 1 seconds.
+Error:
+('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]SSL Provider: The certificate chain was issued by an authority that is not trusted.\r\n (-2146893019) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (-2146893019); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+[0m18:13:20.085518 [debug] [MainThread]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ROYSHP\FYT;Database=BankWarehouseDB;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m18:13:20.094985 [debug] [MainThread]: fabric adapter: Error running SQL: select 1 as id
+[0m18:13:20.095987 [debug] [MainThread]: fabric adapter: Rolling back transaction.
+[0m18:13:20.096499 [debug] [MainThread]: On debug: No close available on handle
+[0m18:13:20.096499 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m18:13:20.097514 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m18:13:20.098510 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\rodney\Desktop\a\BankDataWarehouse\dbt_project.yml> not found
+
+[0m18:13:20.098510 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  ('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]SSL Provider: The certificate chain was issued by an authority that is not trusted.\r\n (-2146893019) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (-2146893019); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m18:13:20.099514 [debug] [MainThread]: Command `dbt debug` failed at 18:13:20.099514 after 5.38 seconds
+[0m18:13:20.100766 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:13:20.101271 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C982177C80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C98202B8F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C982259C70>]}
+[0m18:13:20.101271 [debug] [MainThread]: Flushing usage events
+[0m18:13:22.595396 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:13:55.918500 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7221E9EB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F722189AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F722138410>]}
+
+
+============================== 18:13:55.937764 | 510f2d2c-a562-47b5-8123-9a99b650b1e5 ==============================
+[0m18:13:55.937764 [info ] [MainThread]: Running with dbt=1.11.2
+[0m18:13:55.940365 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\rodney\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:13:55.990885 [info ] [MainThread]: dbt version: 1.11.2
+[0m18:13:55.991898 [info ] [MainThread]: python version: 3.12.10
+[0m18:13:55.993899 [info ] [MainThread]: python path: C:\Users\rodney\Desktop\a\BankDataWarehouse\.venv\Scripts\python.exe
+[0m18:13:55.994900 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m18:13:57.009632 [info ] [MainThread]: Using profiles dir at C:\Users\rodney\.dbt
+[0m18:13:57.012374 [info ] [MainThread]: Using profiles.yml file at C:\Users\rodney\.dbt\profiles.yml
+[0m18:13:57.014456 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\rodney\Desktop\a\BankDataWarehouse\dbt_project.yml
+[0m18:13:57.017073 [info ] [MainThread]: adapter type: sqlserver
+[0m18:13:57.018616 [info ] [MainThread]: adapter version: 1.9.0
+[0m18:13:57.021682 [info ] [MainThread]: Configuration:
+[0m18:13:57.024707 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m18:13:57.026771 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m18:13:57.029828 [info ] [MainThread]: Required dependencies:
+[0m18:13:57.034353 [debug] [MainThread]: Executing "git --help"
+[0m18:13:57.262348 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m18:13:57.264352 [debug] [MainThread]: STDERR: "b''"
+[0m18:13:57.265871 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m18:13:57.268191 [info ] [MainThread]: Connection:
+[0m18:13:57.269705 [info ] [MainThread]:   server: ROYSHP\FYT
+[0m18:13:57.272283 [info ] [MainThread]:   database: BankWarehouseDB
+[0m18:13:57.274282 [info ] [MainThread]:   schema: dbo
+[0m18:13:57.276824 [info ] [MainThread]:   UID: None
+[0m18:13:57.279361 [info ] [MainThread]:   client_id: None
+[0m18:13:57.282962 [info ] [MainThread]:   authentication: sql
+[0m18:13:57.286466 [info ] [MainThread]:   encrypt: True
+[0m18:13:57.291369 [info ] [MainThread]:   trust_cert: False
+[0m18:13:57.293941 [info ] [MainThread]:   retries: 3
+[0m18:13:57.295941 [info ] [MainThread]:   login_timeout: 0
+[0m18:13:57.298679 [info ] [MainThread]:   query_timeout: 0
+[0m18:13:57.301216 [info ] [MainThread]:   trace_flag: False
+[0m18:13:57.303494 [info ] [MainThread]:   port: 1433
+[0m18:13:57.306616 [info ] [MainThread]: Registered adapter: sqlserver=1.9.0
+[0m18:13:58.555349 [debug] [MainThread]: Acquiring new sqlserver connection 'debug'
+[0m18:13:58.556879 [debug] [MainThread]: Using sqlserver connection "debug"
+[0m18:13:58.558406 [debug] [MainThread]: On debug: select 1 as id
+[0m18:13:58.559406 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:13:58.560915 [debug] [MainThread]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ROYSHP\FYT;Database=BankWarehouseDB;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m18:13:58.628410 [debug] [MainThread]: fabric adapter: Got a retryable error when attempting to open a sqlserver connection.
+3 attempts remaining. Retrying in 1 seconds.
+Error:
+('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]SSL Provider: The certificate chain was issued by an authority that is not trusted.\r\n (-2146893019) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (-2146893019); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+[0m18:13:59.630133 [debug] [MainThread]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ROYSHP\FYT;Database=BankWarehouseDB;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m18:13:59.645926 [debug] [MainThread]: fabric adapter: Got a retryable error when attempting to open a sqlserver connection.
+2 attempts remaining. Retrying in 1 seconds.
+Error:
+('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]SSL Provider: The certificate chain was issued by an authority that is not trusted.\r\n (-2146893019) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (-2146893019); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+[0m18:14:00.647678 [debug] [MainThread]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ROYSHP\FYT;Database=BankWarehouseDB;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m18:14:00.664031 [debug] [MainThread]: fabric adapter: Got a retryable error when attempting to open a sqlserver connection.
+1 attempts remaining. Retrying in 1 seconds.
+Error:
+('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]SSL Provider: The certificate chain was issued by an authority that is not trusted.\r\n (-2146893019) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (-2146893019); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+[0m18:14:01.665872 [debug] [MainThread]: fabric adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=ROYSHP\FYT;Database=BankWarehouseDB;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.9.3;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m18:14:01.679397 [debug] [MainThread]: fabric adapter: Error running SQL: select 1 as id
+[0m18:14:01.679397 [debug] [MainThread]: fabric adapter: Rolling back transaction.
+[0m18:14:01.680910 [debug] [MainThread]: On debug: No close available on handle
+[0m18:14:01.680910 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m18:14:01.682925 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m18:14:01.682925 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\rodney\Desktop\a\BankDataWarehouse\dbt_project.yml> not found
+
+[0m18:14:01.683923 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  ('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]SSL Provider: The certificate chain was issued by an authority that is not trusted.\r\n (-2146893019) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (-2146893019); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m18:14:01.686994 [debug] [MainThread]: Command `dbt debug` failed at 18:14:01.686994 after 6.11 seconds
+[0m18:14:01.688300 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m18:14:01.689650 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F722DCB260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7222D68D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F722E1EFC0>]}
+[0m18:14:01.689650 [debug] [MainThread]: Flushing usage events
+[0m18:14:08.004245 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:23:14.271950 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002764EB47AA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000276535CB5C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000276535C86B0>]}
+
+
+============================== 18:23:14.286764 | 40a3cf19-488b-4dcb-8d97-5e402301d28b ==============================
+[0m18:23:14.286764 [info ] [MainThread]: Running with dbt=1.11.2
+[0m18:23:14.288285 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\rodney\\.dbt', 'invocation_command': 'dbt seed', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m18:23:14.289285 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\rodney\Desktop\a\BankDataWarehouse\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:23:14.291048 [debug] [MainThread]: Command `dbt seed` failed at 18:23:14.291048 after 0.29 seconds
+[0m18:23:14.292061 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000276533612B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000276534A8E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002765395F9E0>]}
+[0m18:23:14.292577 [debug] [MainThread]: Flushing usage events
+[0m18:23:17.778058 [debug] [MainThread]: An error was encountered while trying to flush usage events

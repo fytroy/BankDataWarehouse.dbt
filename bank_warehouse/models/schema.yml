@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Cleaned customer list with no duplicates and valid emails."
+    columns:
+      - name: customer_id
+        description: "Primary Key"
+        tests:
+          - unique   # Fails if duplicate IDs exist
+          - not_null # Fails if ID is missing
+
+      - name: email
+        tests:
+          - not_null # Fails if our cleaning logic didn't fix the missing email
